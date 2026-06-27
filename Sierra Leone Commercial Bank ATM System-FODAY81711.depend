@@ -1,0 +1,22 @@
+# depslib dependency file v1.0
+1782489390 source:c:\users\dell\onedrive\documents\atm system\sierra leone commercial bank atm system-foday81711\main.cpp
+	"SlcbATM.h"
+	<iostream>
+
+1782489217 c:\users\dell\onedrive\documents\atm system\sierra leone commercial bank atm system-foday81711\slcbatm.h
+	"Account.h"
+	<vector>
+
+1782488735 c:\users\dell\onedrive\documents\atm system\sierra leone commercial bank atm system-foday81711\account.h
+	<string>
+
+1782489318 source:c:\users\dell\onedrive\documents\atm system\sierra leone commercial bank atm system-foday81711\slcbatm.cpp
+	"SlcbATM.h"
+	<iostream>
+	<iomanip>
+
+1782489444 source:c:\users\dell\onedrive\documents\atm system\sierra leone commercial bank atm system-foday81711\account.cpp
+	"Account.h"
+	<iostream>
+	<iomanip>
+
